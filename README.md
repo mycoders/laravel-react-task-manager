@@ -17,7 +17,7 @@ composer install
 cp .env.example .env
 php artisan key:generate
 mkdir -p database
- touch database/database.sqlite
+touch database/database.sqlite
 php artisan migrate
 php artisan serve
 ```
