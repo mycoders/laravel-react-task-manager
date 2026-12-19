@@ -6,7 +6,7 @@ A small full-stack portfolio app: a Laravel 13 JSON API backed by SQLite and a R
 
 - PHP 8.3+
 - Composer
-- Node.js 20+
+- Node.js 20.19+ or 22.12+
 
 ## Start the Laravel API
 
