@@ -1,10 +1,10 @@
 # Laravel + React Task Manager
 
-A small full-stack portfolio app: a Laravel 11 JSON API backed by SQLite and a React + TypeScript frontend. Create, complete, filter, and delete tasks.
+A small full-stack portfolio app: a Laravel 13 JSON API backed by SQLite and a React + TypeScript frontend. Create, complete, filter, and delete tasks.
 
 ## Requirements
 
-- PHP 8.2+
+- PHP 8.3+
 - Composer
 - Node.js 20+
 
